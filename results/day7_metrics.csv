@@ -1,0 +1,3 @@
+Dataset,Num_Parents,Num_Nannies,Num_Matches,Avg_Score,Min_Score,Max_Score,Median_Score,Std_Dev
+Training,27,23,81,73.69135802469135,63.0,90.0,72.0,6.256391645938885
+Test,10,8,30,71.34966666666666,56.33,87.0,73.5,7.787658391469302

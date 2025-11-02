@@ -1,0 +1,112 @@
+Dataset,Parent ID,Parent Name,Parent Location,Rank,Nanny ID,Nanny Name,Nanny Location,Total Score,Location Score,Budget Score,Hours Score,Age Score,Language Score
+TRAINING,8,Rahul Vaidya,shivaji nagar,1,UPC-0002,Renuka,shivaji nagar,77.33,30,15,20,9.0,3.33
+TRAINING,8,Rahul Vaidya,shivaji nagar,2,UPC-0013,Samreen Taj,shivaji nagar,71.67,30,15,8,12.0,6.67
+TRAINING,8,Rahul Vaidya,shivaji nagar,3,UPC-0015,Manjula,whitefield,71.33,18,15,20,15.0,3.33
+TRAINING,15,Vishweshwari Joshi,cubbon park,1,UPC-0011,Salma Banu,cubbon park,76.5,30,15,8,13.5,10.0
+TRAINING,15,Vishweshwari Joshi,cubbon park,2,UPC-0003,Sujatha ,rt nagar,66.0,18,15,8,15.0,10.0
+TRAINING,15,Vishweshwari Joshi,cubbon park,3,UPC-0021,Soumya,cubbon park,65.33,30,15,8,9.0,3.33
+TRAINING,12,Nisha Kode,shivaji nagar,1,UPC-0002,Renuka,shivaji nagar,79.0,30,15,20,9.0,5.0
+TRAINING,12,Nisha Kode,shivaji nagar,2,UPC-0013,Samreen Taj,shivaji nagar,75.0,30,15,8,12.0,10.0
+TRAINING,12,Nisha Kode,shivaji nagar,3,UPC-0015,Manjula,whitefield,73.0,18,15,20,15.0,5.0
+TRAINING,32,Ashwin ,btm layout layout,1,UPC-0012,Geetha R,btm layout layout,63.0,30,15,8,0.0,10.0
+TRAINING,32,Ashwin ,btm layout layout,2,UPC-0015,Manjula,whitefield,63.0,18,15,20,0.0,10.0
+TRAINING,32,Ashwin ,btm layout layout,3,UPC-0004,N Sathya,btm layout layout,63.0,30,15,8,0.0,10.0
+TRAINING,9,Amith Naik,whitefield,1,UPC-0015,Manjula,whitefield,90.0,30,15,20,15.0,10.0
+TRAINING,9,Amith Naik,whitefield,2,UPC-0019,TS Supreeta,whitefield,87.0,30,15,20,12.0,10.0
+TRAINING,9,Amith Naik,whitefield,3,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,19,Naghma Sayed,yeshwanthpur,1,UPC-0020,Jyothi,yeshwanthpur,77.0,30,15,20,12.0,0.0
+TRAINING,19,Naghma Sayed,yeshwanthpur,2,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,19,Naghma Sayed,yeshwanthpur,3,UPC-0031,Manjula S,yeshwanthpur,72.0,30,15,8,9.0,10.0
+TRAINING,0,Latha S,cubbon park,1,UPC-0011,Salma Banu,cubbon park,72.5,30,15,4,13.5,10.0
+TRAINING,0,Latha S,cubbon park,2,UPC-0001,Gowthami T V,cubbon park,68.0,30,15,4,9.0,10.0
+TRAINING,0,Latha S,cubbon park,3,UPC-0003,Sujatha ,rt nagar,66.0,18,15,8,15.0,10.0
+TRAINING,31,Rahul,cubbon park,1,UPC-0011,Salma Banu,cubbon park,88.5,30,15,20,13.5,10.0
+TRAINING,31,Rahul,cubbon park,2,UPC-0021,Soumya,cubbon park,80.67,30,15,20,9.0,6.67
+TRAINING,31,Rahul,cubbon park,3,UPC-0015,Manjula,whitefield,74.67,18,15,20,15.0,6.67
+TRAINING,5,Shivu Sharma,btm layout layout,1,UPC-0014,Mahalashmi M,btm layout layout,75.0,30,15,8,12.0,10.0
+TRAINING,5,Shivu Sharma,btm layout layout,2,UPC-0006,Mahalashmi M,btm layout layout,72.0,30,15,8,9.0,10.0
+TRAINING,5,Shivu Sharma,btm layout layout,3,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,11,Samreen Arif,btm layout layout,1,UPC-0014,Mahalashmi M,btm layout layout,75.0,30,15,8,12.0,10.0
+TRAINING,11,Samreen Arif,btm layout layout,2,UPC-0006,Mahalashmi M,btm layout layout,72.0,30,15,8,9.0,10.0
+TRAINING,11,Samreen Arif,btm layout layout,3,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,1,Srikumar R,shivaji nagar,1,UPC-0003,Sujatha ,rt nagar,66.0,18,15,8,15.0,10.0
+TRAINING,1,Srikumar R,shivaji nagar,2,UPC-0019,TS Supreeta,whitefield,65.0,18,15,20,12.0,0.0
+TRAINING,1,Srikumar R,shivaji nagar,3,UPC-0013,Samreen Taj,shivaji nagar,65.0,30,15,8,12.0,0.0
+TRAINING,27,Lasya,cubbon park,1,UPC-0011,Salma Banu,cubbon park,88.5,30,15,20,13.5,10.0
+TRAINING,27,Lasya,cubbon park,2,UPC-0021,Soumya,cubbon park,74.0,30,15,20,9.0,0.0
+TRAINING,27,Lasya,cubbon park,3,UPC-0015,Manjula,whitefield,68.0,18,15,20,15.0,0.0
+TRAINING,21,Geegin,shivaji nagar,1,UPC-0015,Manjula,whitefield,78.0,18,15,20,15.0,10.0
+TRAINING,21,Geegin,shivaji nagar,2,UPC-0013,Samreen Taj,shivaji nagar,75.0,30,15,8,12.0,10.0
+TRAINING,21,Geegin,shivaji nagar,3,UPC-0002,Renuka,shivaji nagar,74.0,30,15,20,9.0,0.0
+TRAINING,2,Somasree Saha,rt nagar,1,UPC-0003,Sujatha ,rt nagar,78.0,30,15,8,15.0,10.0
+TRAINING,2,Somasree Saha,rt nagar,2,UPC-0027,Mehak,rt nagar,72.0,30,15,8,9.0,10.0
+TRAINING,2,Somasree Saha,rt nagar,3,UPC-0005,Jyothi,rt nagar,72.0,30,15,8,9.0,10.0
+TRAINING,36,Sushmitha,rt nagar,1,UPC-0005,Jyothi,rt nagar,63.0,30,15,8,0.0,10.0
+TRAINING,36,Sushmitha,rt nagar,2,UPC-0019,TS Supreeta,whitefield,63.0,18,15,20,0.0,10.0
+TRAINING,36,Sushmitha,rt nagar,3,UPC-0003,Sujatha ,rt nagar,63.0,30,15,8,0.0,10.0
+TRAINING,34,Ahirup,rt nagar,1,UPC-0003,Sujatha ,rt nagar,78.0,30,15,8,15.0,10.0
+TRAINING,34,Ahirup,rt nagar,2,UPC-0027,Mehak,rt nagar,72.0,30,15,8,9.0,10.0
+TRAINING,34,Ahirup,rt nagar,3,UPC-0005,Jyothi,rt nagar,72.0,30,15,8,9.0,10.0
+TRAINING,3,Tittu Stanley,btm layout layout,1,UPC-0014,Mahalashmi M,btm layout layout,75.0,30,15,8,12.0,10.0
+TRAINING,3,Tittu Stanley,btm layout layout,2,UPC-0006,Mahalashmi M,btm layout layout,72.0,30,15,8,9.0,10.0
+TRAINING,3,Tittu Stanley,btm layout layout,3,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,33,Robin,shivaji nagar,1,UPC-0013,Samreen Taj,shivaji nagar,75.0,30,15,8,12.0,10.0
+TRAINING,33,Robin,shivaji nagar,2,UPC-0022,patima,shivaji nagar,72.0,30,15,8,9.0,10.0
+TRAINING,33,Robin,shivaji nagar,3,UPC-0026,Archana,shivaji nagar,72.0,30,15,8,9.0,10.0
+TRAINING,23,Ankit Jain,yeshwanthpur,1,UPC-0020,Jyothi,yeshwanthpur,77.0,30,15,20,12.0,0.0
+TRAINING,23,Ankit Jain,yeshwanthpur,2,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,23,Ankit Jain,yeshwanthpur,3,UPC-0031,Manjula S,yeshwanthpur,72.0,30,15,8,9.0,10.0
+TRAINING,30,Reshu,yeshwanthpur,1,UPC-0020,Jyothi,yeshwanthpur,77.0,30,15,20,12.0,0.0
+TRAINING,30,Reshu,yeshwanthpur,2,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,30,Reshu,yeshwanthpur,3,UPC-0031,Manjula S,yeshwanthpur,72.0,30,15,8,9.0,10.0
+TRAINING,10,Prasant Senapati,cubbon park,1,UPC-0011,Salma Banu,cubbon park,88.5,30,15,20,13.5,10.0
+TRAINING,10,Prasant Senapati,cubbon park,2,UPC-0021,Soumya,cubbon park,74.0,30,15,20,9.0,0.0
+TRAINING,10,Prasant Senapati,cubbon park,3,UPC-0002,Renuka,shivaji nagar,72.0,18,15,20,9.0,10.0
+TRAINING,22,Shagun‪,whitefield,1,UPC-0015,Manjula,whitefield,80.0,30,15,20,15.0,0.0
+TRAINING,22,Shagun‪,whitefield,2,UPC-0019,TS Supreeta,whitefield,77.0,30,15,20,12.0,0.0
+TRAINING,22,Shagun‪,whitefield,3,UPC-0007,Konaki Madhavi,whitefield,72.0,30,15,8,9.0,10.0
+TRAINING,18,Ankita Sharma,whitefield,1,UPC-0015,Manjula,whitefield,80.0,30,15,20,15.0,0.0
+TRAINING,18,Ankita Sharma,whitefield,2,UPC-0019,TS Supreeta,whitefield,77.0,30,15,20,12.0,0.0
+TRAINING,18,Ankita Sharma,whitefield,3,UPC-0007,Konaki Madhavi,whitefield,72.0,30,15,8,9.0,10.0
+TRAINING,20,Bairavi Ambalatharasu,cubbon park,1,UPC-0011,Salma Banu,cubbon park,88.5,30,15,20,13.5,10.0
+TRAINING,20,Bairavi Ambalatharasu,cubbon park,2,UPC-0021,Soumya,cubbon park,74.0,30,15,20,9.0,0.0
+TRAINING,20,Bairavi Ambalatharasu,cubbon park,3,UPC-0001,Gowthami T V,cubbon park,68.0,30,15,4,9.0,10.0
+TRAINING,7,Simrandeep Pall,yeshwanthpur,1,UPC-0031,Manjula S,yeshwanthpur,72.0,30,15,8,9.0,10.0
+TRAINING,7,Simrandeep Pall,yeshwanthpur,2,UPC-0029,Roshan Bhanu,yeshwanthpur,72.0,30,15,8,9.0,10.0
+TRAINING,7,Simrandeep Pall,yeshwanthpur,3,UPC-0008,Arthi,yeshwanthpur,72.0,30,15,8,9.0,10.0
+TRAINING,14,Deepika B N,whitefield,1,UPC-0015,Manjula,whitefield,90.0,30,15,20,15.0,10.0
+TRAINING,14,Deepika B N,whitefield,2,UPC-0019,TS Supreeta,whitefield,77.0,30,15,20,12.0,0.0
+TRAINING,14,Deepika B N,whitefield,3,UPC-0023,Nagaveni,whitefield,72.0,30,15,8,9.0,10.0
+TRAINING,28,Sandeep ,yeshwanthpur,1,UPC-0017,Sagaya Rani,yeshwanthpur,75.0,30,15,8,12.0,10.0
+TRAINING,28,Sandeep ,yeshwanthpur,2,UPC-0019,TS Supreeta,whitefield,75.0,18,15,20,12.0,10.0
+TRAINING,28,Sandeep ,yeshwanthpur,3,UPC-0029,Roshan Bhanu,yeshwanthpur,72.0,30,15,8,9.0,10.0
+TEST,17,Rachel Seymour,btm layout layout,1,UPC-0018,Aisha,btm layout layout,75.0,30,15,20,0.0,10.0
+TEST,17,Rachel Seymour,btm layout layout,2,UPC-0016,Jeevitha,cubbon park,63.0,18,15,20,0.0,10.0
+TEST,17,Rachel Seymour,btm layout layout,3,UPC-0030,Saiyyada Faheemunisa,btm layout layout,63.0,30,15,8,0.0,10.0
+TEST,13,Aditya jhunjhunwala,btm layout layout,1,UPC-0018,Aisha,btm layout layout,87.0,30,15,20,12.0,10.0
+TEST,13,Aditya jhunjhunwala,btm layout layout,2,UPC-0016,Jeevitha,cubbon park,78.0,18,15,20,15.0,10.0
+TEST,13,Aditya jhunjhunwala,btm layout layout,3,UPC-0030,Saiyyada Faheemunisa,btm layout layout,75.0,30,15,8,12.0,10.0
+TEST,4,Jyoti Singh,rt nagar,1,UPC-0016,Jeevitha,cubbon park,78.0,18,15,20,15.0,10.0
+TEST,4,Jyoti Singh,rt nagar,2,UPC-0025,Dilshad,rt nagar,76.5,30,15,8,13.5,10.0
+TEST,4,Jyoti Singh,rt nagar,3,UPC-0028,Vanita,cubbon park,63.0,18,15,8,12.0,10.0
+TEST,29,Pragati,btm layout layout,1,UPC-0018,Aisha,btm layout layout,82.0,30,15,20,12.0,5.0
+TEST,29,Pragati,btm layout layout,2,UPC-0016,Jeevitha,cubbon park,73.0,18,15,20,15.0,5.0
+TEST,29,Pragati,btm layout layout,3,UPC-0030,Saiyyada Faheemunisa,btm layout layout,70.0,30,15,8,12.0,5.0
+TEST,35,Stuti ,cubbon park,1,UPC-0028,Vanita,cubbon park,75.0,30,15,8,12.0,10.0
+TEST,35,Stuti ,cubbon park,2,UPC-0016,Jeevitha,cubbon park,74.0,30,15,4,15.0,10.0
+TEST,35,Stuti ,cubbon park,3,UPC - 0027,Kalaivani ,yeshwanthpur,61.0,18,15,8,15.0,5.0
+TEST,25,Abhishek,shivaji nagar,1,UPC-0009,D Sathya,shivaji nagar,83.33,30,15,20,15.0,3.33
+TEST,25,Abhishek,shivaji nagar,2,UPC-0016,Jeevitha,cubbon park,71.33,18,15,20,15.0,3.33
+TEST,25,Abhishek,shivaji nagar,3,UPC-0028,Vanita,cubbon park,56.33,18,15,8,12.0,3.33
+TEST,6,Shubhita Khare,whitefield,1,UPC-0010,Mansi Ginima,whitefield,75.0,30,15,8,12.0,10.0
+TEST,6,Shubhita Khare,whitefield,2,UPC-0028,Vanita,cubbon park,63.0,18,15,8,12.0,10.0
+TEST,6,Shubhita Khare,whitefield,3,UPC-0016,Jeevitha,cubbon park,62.0,18,15,4,15.0,10.0
+TEST,26,Ujjwal,rt nagar,1,UPC-0016,Jeevitha,cubbon park,78.0,18,15,20,15.0,10.0
+TEST,26,Ujjwal,rt nagar,2,UPC-0025,Dilshad,rt nagar,76.5,30,15,8,13.5,10.0
+TEST,26,Ujjwal,rt nagar,3,UPC-0028,Vanita,cubbon park,63.0,18,15,8,12.0,10.0
+TEST,24,Sonali,rt nagar,1,UPC-0016,Jeevitha,cubbon park,78.0,18,15,20,15.0,10.0
+TEST,24,Sonali,rt nagar,2,UPC-0025,Dilshad,rt nagar,71.5,30,15,8,13.5,5.0
+TEST,24,Sonali,rt nagar,3,UPC-0028,Vanita,cubbon park,63.0,18,15,8,12.0,10.0
+TEST,16,Sai Chand Ganta,yeshwanthpur,1,UPC - 0027,Kalaivani ,yeshwanthpur,78.0,30,15,8,15.0,10.0
+TEST,16,Sai Chand Ganta,yeshwanthpur,2,UPC-0016,Jeevitha,cubbon park,68.0,18,15,20,15.0,0.0
+TEST,16,Sai Chand Ganta,yeshwanthpur,3,UPC-0009,D Sathya,shivaji nagar,60.0,0,15,20,15.0,10.0
