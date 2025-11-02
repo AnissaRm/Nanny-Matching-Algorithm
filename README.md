@@ -16,12 +16,13 @@ Urban Parent Company was manually reviewing **1,147 possible combinations** (37 
 
 The matching system evaluates **5 key compatibility factors** with scientifically-weighted scoring:
 
-| Factor             | Weight | Intelligence Applied                           |
-| **🏠 Location**   | 30% | Geographic proximity + travel willingness analysis|
-| **💰 Budget**     | 25% | Rate affordability assessment (expandable framework) |
-| **⏰ Hours**      | 20% | Schedule compatibility with flexibility scoring |
-| **👶 Baby Age**   | 15% | Experience-based age appropriateness matching |
-| **🗣️ Language**   | 10% | Communication compatibility assessment |
+| Factor | Weight | Intelligence Applied |
+|--------|--------|---------------------|
+| **🏠 Location** | 30% | Geographic proximity + travel willingness analysis |
+| **💰 Budget** | 25% | Rate affordability assessment (expandable framework) |
+| **⏰ Hours** | 20% | Schedule compatibility with flexibility scoring |
+| **👶 Baby Age** | 15% | Experience-based age appropriateness matching |
+| **🗣️ Language** | 10% | Communication compatibility assessment |
 
 ### 📊 Performance Tiers
 - 🌟🌟🌟 **90-100**: Excellent match - Contact immediately
