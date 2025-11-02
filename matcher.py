@@ -1,7 +1,4 @@
 """
-Urban Parent Company - Nanny Matching Algorithm
-Passionett AI Automation Sprint - Anissa Rmedi
-
 Usage:
     import pandas as pd
     from matcher import find_top_matches

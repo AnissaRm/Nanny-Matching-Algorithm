@@ -1,8 +1,3 @@
-"""
-Simple Sample - Works with Raw Excel Files
-No data preparation needed!
-"""
-
 import pandas as pd
 from matcher import find_top_matches
 
